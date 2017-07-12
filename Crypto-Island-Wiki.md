@@ -3,4 +3,4 @@
 ## Welcome to the CryptoIsland wiki!
 
 * [FAQ](https://github.com/CryptoIsland/Wiki/wiki/Frequently-Asked-Questions)
-* [Whitepaper](whitepaper)
+* [Whitepaper](https://github.com/CryptoIsland/Wiki/wiki/Whitepaper)
