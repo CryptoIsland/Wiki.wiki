@@ -27,6 +27,8 @@
 ## What is the legal status of CryptoIsland?
 
 ## How do I contact you?
+Your feedback is highly appreciated: Join our Slack channel.
+
 You can also get in touch with us through our
 [Twitter profile](https://twitter.com/CryptoIsland),
 [Bitcointalk post](https://bitcointalk.org/index.php?topic=1937519)
