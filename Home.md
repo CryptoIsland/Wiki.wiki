@@ -4,3 +4,8 @@
 
 * [FAQ](https://github.com/CryptoIsland/Wiki/wiki/Frequently-Asked-Questions)
 * [Whitepaper](https://github.com/CryptoIsland/Wiki/wiki/Whitepaper)
+
+## Other resources
+* [Official website](https://cryptoisland.foundation)
+* [Twitter](https://twitter.com/CryptoIsland)
+* [BitcoinTalk](https://bitcointalk.org/index.php?topic=1937519.0)
