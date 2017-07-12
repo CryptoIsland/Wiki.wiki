@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [What makes the CrpytoIsland project so special?](#what-makes-the-crpytoisland-project-so-special)
+* [What makes the Crpyto Island project so special?](#what-makes-the-crpyto-island-project-so-special)
 * [So you're raising funds to buy a real, physical island?](#so-youre-raising-funds-to-buy-a-real-physical-island)
 * [What are the benefits of owning an island?](#what-are-the-benefits-of-owning-an-island)
 * [How can I invest in Crypto Island?](#how-can-i-invest-in-crypto-island)
@@ -10,14 +10,14 @@
 * [What is the legal status of CryptoIsland?](#what-is-the-legal-status-of-cryptoisland)
 * [How do I contact you?](#how-do-i-contact-you)
 
-## What makes the CrpytoIsland project so special?
-The CryptoIsland project will be the ultimate go-to meeting place for the cryptocurrency elite. Branson and Disney did well with their 'own island' ideas and indeed, own their own island ideas. They had substance. If the day comes that a crypto currency funds an island acquisition, we would have truly turned a corner.
+## What makes the Crpyto Island project so special?
+The Crypto Island project will be the ultimate go-to meeting place for the cryptocurrency elite. Branson and Disney did well with their 'own island' ideas and indeed, own their own island ideas. They had substance. If the day comes that a crypto currency funds an island acquisition, we would have truly turned a corner.
 
 ## So you're raising funds to buy a real, physical island?
 Yes, a real island will be purchased with funds raised during the crowdfunding effort.
 
 ## What are the benefits of owning an island?
-
+A self sufficient, collectively owned autonomous island would enable the cryptocurrency community to participate in a circular-economy experiment.
 
 ## How can I invest in Crypto Island?
 A token sale will be organized to secure funding for the initial investment of purchasing an island and setting up island’s infrastructure. XIT token cost at the Token Sale will be fixed at a price of 100 XIT per 1 USD. The token sale will last for 30 days. Total amount collected in USD will be calculated at the end of the token sale. The minimum amount for the token sale crowd funding effort to be considered successful is $500.000,00 (five hundred thousand dollars).
