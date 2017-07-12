@@ -1,4 +1,4 @@
 Welcome to the CryptoIsland wiki!
 
-[FAQ](faq)
-[Whitepaper](whitepaper)
+* [FAQ](faq)
+* [Whitepaper](whitepaper)
